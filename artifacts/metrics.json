@@ -1,0 +1,394 @@
+{
+  "generated_at": "2026-11-23T18:59:29",
+  "data": {
+    "n_train": 300,
+    "n_val": 60,
+    "n_test": 120,
+    "n_days": 60
+  },
+  "detection": {
+    "model": {
+      "n_episodes": 77,
+      "median_delay_nights": 2.0,
+      "mean_delay_nights": 5.513888888888889,
+      "detected_pct": 93.5064935064935,
+      "false_alarms_per_building_month": 0.19583333333333333,
+      "false_alarm_episodes": 47,
+      "onset_after_shadow": {
+        "n_episodes": 63,
+        "median_delay_nights": 2.0,
+        "mean_delay_nights": 2.389830508474576,
+        "detected_pct": 93.65079365079364
+      }
+    },
+    "rule": {
+      "n_episodes": 77,
+      "median_delay_nights": 1.0,
+      "mean_delay_nights": 1.8904109589041096,
+      "detected_pct": 94.8051948051948,
+      "false_alarms_per_building_month": 2.6375,
+      "false_alarm_episodes": 633,
+      "onset_after_shadow": {
+        "n_episodes": 63,
+        "median_delay_nights": 1.0,
+        "mean_delay_nights": 2.0166666666666666,
+        "detected_pct": 95.23809523809523
+      }
+    },
+    "rule_persistent": {
+      "n_episodes": 77,
+      "median_delay_nights": 1.0,
+      "mean_delay_nights": 2.5588235294117645,
+      "detected_pct": 88.31168831168831,
+      "false_alarms_per_building_month": 0.975,
+      "false_alarm_episodes": 234,
+      "onset_after_shadow": {
+        "n_episodes": 63,
+        "median_delay_nights": 1.0,
+        "mean_delay_nights": 2.5636363636363635,
+        "detected_pct": 87.3015873015873
+      }
+    },
+    "by_label": {
+      "model": {
+        "leak": {
+          "n_episodes": 45,
+          "median_delay_nights": 2.0,
+          "mean_delay_nights": 5.365853658536586,
+          "detected_pct": 91.11111111111111
+        },
+        "check_valve": {
+          "n_episodes": 14,
+          "median_delay_nights": 2.0,
+          "mean_delay_nights": 8.0,
+          "detected_pct": 92.85714285714286
+        },
+        "tank_fault": {
+          "n_episodes": 18,
+          "median_delay_nights": 3.0,
+          "mean_delay_nights": 4.055555555555555,
+          "detected_pct": 100.0
+        }
+      },
+      "rule": {
+        "leak": {
+          "n_episodes": 45,
+          "median_delay_nights": 1.0,
+          "mean_delay_nights": 1.1162790697674418,
+          "detected_pct": 95.55555555555556
+        },
+        "check_valve": {
+          "n_episodes": 14,
+          "median_delay_nights": 1.0,
+          "mean_delay_nights": 1.1538461538461537,
+          "detected_pct": 92.85714285714286
+        },
+        "tank_fault": {
+          "n_episodes": 18,
+          "median_delay_nights": 3.0,
+          "mean_delay_nights": 4.411764705882353,
+          "detected_pct": 94.44444444444444
+        }
+      },
+      "rule_persistent": {
+        "leak": {
+          "n_episodes": 45,
+          "median_delay_nights": 1.0,
+          "mean_delay_nights": 1.5,
+          "detected_pct": 93.33333333333333
+        },
+        "check_valve": {
+          "n_episodes": 14,
+          "median_delay_nights": 1.0,
+          "mean_delay_nights": 1.7692307692307692,
+          "detected_pct": 92.85714285714286
+        },
+        "tank_fault": {
+          "n_episodes": 18,
+          "median_delay_nights": 2.0,
+          "mean_delay_nights": 6.769230769230769,
+          "detected_pct": 72.22222222222221
+        }
+      }
+    },
+    "by_leak_bucket": {
+      "model": {
+        "5-20": {
+          "n_episodes": 13,
+          "median_delay_nights": 13.0,
+          "mean_delay_nights": 11.777777777777779,
+          "detected_pct": 69.23076923076923
+        },
+        "20-50": {
+          "n_episodes": 11,
+          "median_delay_nights": 2.0,
+          "mean_delay_nights": 5.545454545454546,
+          "detected_pct": 100.0
+        },
+        "50-200": {
+          "n_episodes": 21,
+          "median_delay_nights": 1.0,
+          "mean_delay_nights": 2.5238095238095237,
+          "detected_pct": 100.0
+        }
+      },
+      "rule": {
+        "5-20": {
+          "n_episodes": 13,
+          "median_delay_nights": 1.0,
+          "mean_delay_nights": 1.4545454545454546,
+          "detected_pct": 84.61538461538461
+        },
+        "20-50": {
+          "n_episodes": 11,
+          "median_delay_nights": 1.0,
+          "mean_delay_nights": 1.0,
+          "detected_pct": 100.0
+        },
+        "50-200": {
+          "n_episodes": 21,
+          "median_delay_nights": 1.0,
+          "mean_delay_nights": 1.0,
+          "detected_pct": 100.0
+        }
+      },
+      "rule_persistent": {
+        "5-20": {
+          "n_episodes": 13,
+          "median_delay_nights": 1.0,
+          "mean_delay_nights": 1.7,
+          "detected_pct": 76.92307692307693
+        },
+        "20-50": {
+          "n_episodes": 11,
+          "median_delay_nights": 2.0,
+          "mean_delay_nights": 1.8181818181818181,
+          "detected_pct": 100.0
+        },
+        "50-200": {
+          "n_episodes": 21,
+          "median_delay_nights": 1.0,
+          "mean_delay_nights": 1.2380952380952381,
+          "detected_pct": 100.0
+        }
+      }
+    },
+    "by_level": {
+      "model": {
+        "level1": {
+          "n_episodes": 21,
+          "median_delay_nights": 2.0,
+          "mean_delay_nights": 5.45,
+          "detected_pct": 95.23809523809523
+        },
+        "level2": {
+          "n_episodes": 56,
+          "median_delay_nights": 2.0,
+          "mean_delay_nights": 5.538461538461538,
+          "detected_pct": 92.85714285714286
+        },
+        "level1_small_leak_5_20": {
+          "n_episodes": 4,
+          "median_delay_nights": 15.0,
+          "mean_delay_nights": 10.333333333333334,
+          "detected_pct": 75.0
+        },
+        "level2_small_leak_5_20": {
+          "n_episodes": 9,
+          "median_delay_nights": 8.0,
+          "mean_delay_nights": 12.5,
+          "detected_pct": 66.66666666666666
+        }
+      },
+      "rule": {
+        "level1": {
+          "n_episodes": 21,
+          "median_delay_nights": 1.0,
+          "mean_delay_nights": 1.894736842105263,
+          "detected_pct": 90.47619047619048
+        },
+        "level2": {
+          "n_episodes": 56,
+          "median_delay_nights": 1.0,
+          "mean_delay_nights": 1.8888888888888888,
+          "detected_pct": 96.42857142857143
+        },
+        "level1_small_leak_5_20": {
+          "n_episodes": 4,
+          "median_delay_nights": 1.0,
+          "mean_delay_nights": 1.0,
+          "detected_pct": 75.0
+        },
+        "level2_small_leak_5_20": {
+          "n_episodes": 9,
+          "median_delay_nights": 1.0,
+          "mean_delay_nights": 1.625,
+          "detected_pct": 88.88888888888889
+        }
+      },
+      "rule_persistent": {
+        "level1": {
+          "n_episodes": 21,
+          "median_delay_nights": 1.0,
+          "mean_delay_nights": 3.263157894736842,
+          "detected_pct": 90.47619047619048
+        },
+        "level2": {
+          "n_episodes": 56,
+          "median_delay_nights": 1.0,
+          "mean_delay_nights": 2.2857142857142856,
+          "detected_pct": 87.5
+        },
+        "level1_small_leak_5_20": {
+          "n_episodes": 4,
+          "median_delay_nights": 2.0,
+          "mean_delay_nights": 1.6666666666666667,
+          "detected_pct": 75.0
+        },
+        "level2_small_leak_5_20": {
+          "n_episodes": 9,
+          "median_delay_nights": 1.0,
+          "mean_delay_nights": 1.7142857142857142,
+          "detected_pct": 77.77777777777779
+        }
+      }
+    }
+  },
+  "diagnosis": {
+    "macro_f1": 0.8330912248203383,
+    "accuracy": 0.8710144927536232,
+    "per_class": {
+      "normal": {
+        "precision": 0.8526797737678428,
+        "recall": 0.9690847872666054,
+        "f1": 0.907163323782235,
+        "support": 3267
+      },
+      "leak": {
+        "precision": 0.8699115044247787,
+        "recall": 0.719619326500732,
+        "f1": 0.7876602564102564,
+        "support": 1366
+      },
+      "check_valve": {
+        "precision": 0.9434782608695652,
+        "recall": 0.566579634464752,
+        "f1": 0.7079934747145188,
+        "support": 383
+      },
+      "tank_fault": {
+        "precision": 0.9888143176733781,
+        "recall": 0.876984126984127,
+        "f1": 0.9295478443743428,
+        "support": 504
+      }
+    },
+    "confusion_matrix": [
+      [
+        3166,
+        93,
+        8,
+        0
+      ],
+      [
+        376,
+        983,
+        5,
+        2
+      ],
+      [
+        109,
+        54,
+        217,
+        3
+      ],
+      [
+        62,
+        0,
+        0,
+        442
+      ]
+    ],
+    "labels": [
+      "normal",
+      "leak",
+      "check_valve",
+      "tank_fault"
+    ],
+    "n_days": 5520,
+    "rule_binary_f1_abnormal_vs_normal": 0.6639402560455192,
+    "model_binary_f1_abnormal_vs_normal": 0.8403940886699507
+  },
+  "flow": {
+    "mae_lph_physics": 17.91664933539031,
+    "mae_lph_model": 14.023352370152502,
+    "mape_pct_model": 49.253874203288326,
+    "mape_pct_physics": 60.87439488941572,
+    "n_days": 1492,
+    "by_bucket": {
+      "5-20": {
+        "n": 419,
+        "mae_lph_physics": 10.065415497660892,
+        "mae_lph_model": 8.123362891708178,
+        "mape_pct_model": 110.19487775504075,
+        "mape_pct_physics": 134.75694938850222
+      },
+      "20-50": {
+        "n": 434,
+        "mae_lph_physics": 16.56219228484002,
+        "mae_lph_model": 15.032382044376611,
+        "mape_pct_model": 42.67448973381462,
+        "mape_pct_physics": 52.12710874715658
+      },
+      "50-200": {
+        "n": 639,
+        "mae_lph_physics": 23.98472654657569,
+        "mae_lph_model": 17.206727507640615,
+        "mape_pct_model": 13.762751154097913,
+        "mape_pct_physics": 18.36974989821573
+      }
+    },
+    "level1": {
+      "n": 474,
+      "mae_lph_physics": 14.830602559342577,
+      "mae_lph_model": 12.838107837489869,
+      "mape_pct_model": 37.00027271104629,
+      "mape_pct_physics": 43.06677873927809
+    },
+    "level2": {
+      "n": 1018,
+      "mae_lph_physics": 19.353570918736704,
+      "mae_lph_model": 14.575224578877537,
+      "mape_pct_model": 54.959382167259584,
+      "mape_pct_physics": 69.16595682965662
+    }
+  },
+  "thresholds": {
+    "if_quantile": 0.75,
+    "cls_not_normal": 0.2,
+    "cls_confident": 0.3,
+    "window": 3,
+    "min_hits": 2,
+    "single_night_p_leak": 0.9,
+    "extreme_duty": 0.5,
+    "night_band": "median +/- max(2.5*MAD_sigma, 1.0) on shadow days (first 14)",
+    "small_leak_sample_weight": 3.0,
+    "fixed_rule_night_starts": 3,
+    "val_tuning": {
+      "params": {
+        "if_quantile": 0.75,
+        "cls_not_normal": 0.2,
+        "cls_confident": 0.3,
+        "single_night_p_leak": 0.9
+      },
+      "val_mean_delay_penalised": 5.096774193548387,
+      "val_false_alarms_per_building_month": 0.43333333333333335,
+      "val_detected_frac": 0.967741935483871,
+      "max_fa": 0.5
+    },
+    "legit": {
+      "legit1_lph_per_apt": 0.6294797991009689,
+      "legit2_lph_per_apt": 0.49854829715528604
+    }
+  }
+}

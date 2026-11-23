@@ -1,0 +1,29 @@
+{
+  "params": {
+    "if_quantile": 0.75,
+    "cls_not_normal": 0.2,
+    "cls_confident": 0.3,
+    "window": 3,
+    "min_hits": 2,
+    "single_night_p_leak": 0.9,
+    "extreme_duty": 0.5
+  },
+  "legit": {
+    "legit1_lph_per_apt": 0.6294797991009689,
+    "legit2_lph_per_apt": 0.49854829715528604
+  },
+  "tuning": {
+    "params": {
+      "if_quantile": 0.75,
+      "cls_not_normal": 0.2,
+      "cls_confident": 0.3,
+      "single_night_p_leak": 0.9
+    },
+    "val_mean_delay_penalised": 5.096774193548387,
+    "val_false_alarms_per_building_month": 0.43333333333333335,
+    "val_detected_frac": 0.967741935483871,
+    "max_fa": 0.5
+  },
+  "clf_best_iteration": 159,
+  "reg_best_iteration": 197
+}

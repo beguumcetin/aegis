@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+PLAN.md
+data/features/
+data/export/
+data/demo_mock/
+data/feedback.csv
+artifacts/prev_v1/
